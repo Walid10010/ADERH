@@ -55,12 +55,4 @@ that produced its center. A block-consistent assignment would be
   matplotlib import side effect, unused attributes, and the in-place
   mutation of fitted state during scoring.
 
-## Recommended follow-ups
 
-1. Re-run the ADBench protocol with the two "intended" variants
-   (`anchors[perm]` partners; block-consistent radii) and compare AUCs. If
-   results are equal or better, publish as v2 semantics with a changelog;
-   if worse, the documented reference semantics stand.
-2. Only after that decision, open the PyOD pull request — PyOD reviewers
-   will read the code closely, and it is better to have this analysis in
-   hand than to receive it in review.
